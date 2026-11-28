@@ -1,0 +1,24 @@
+// Deal board data. Every price was read from the named source on 2026-11-28 (see research notes in the repo
+// history): sale price + the usual/comparison price the source showed, a link to the store, and the UTC check time.
+// Prices move during Black Friday weekend — the store page is always the final word.
+
+export const CHECKED_AT = "2026-11-28T02:00:00Z";
+
+export const deals = [
+  { id: "tcl-65-4k-fire-tv", title: "TCL 65-inch 4K UHD HDR Smart TV with Fire TV", store: "Best Buy", category: "TVs", price: 229.99, was: 469.99, url: "https://www.bestbuy.com/site/searchpage.jsp?st=TCL+65+inch+4K+Fire+TV", checked: CHECKED_AT, source: "Bee Bulletin deal table (Best Buy release, Nov 17)" },
+  { id: "sony-xm5", title: "Sony WH-1000XM5 noise-cancelling headphones", store: "Best Buy", category: "Audio", price: 169, was: 398, url: "https://www.bestbuy.com/site/searchpage.jsp?st=Sony+WH-1000XM5", checked: CHECKED_AT, source: "Bee Bulletin deal table (Best Buy release, Nov 17)" },
+  { id: "airpods-pro-3-amazon", title: "Apple AirPods Pro 3", store: "Amazon", category: "Audio", price: 149, was: 249, url: "https://www.amazon.com/s?k=Apple+AirPods+Pro+3", checked: CHECKED_AT, source: "Bee Bulletin (9to5Toys, Nov 23); The Shortcut" },
+  { id: "switch-2-mario-kart", title: "Nintendo Switch 2 + Mario Kart World Bundle", store: "Target", category: "Gaming", price: 499.99, was: 549.99, url: "https://www.target.com/s?searchTerm=Nintendo+Switch+2+Mario+Kart+World+bundle", checked: CHECKED_AT, source: "Bee Bulletin deal table; FINCHANNEL (Nov 27)" },
+  { id: "shark-powerdetect", title: "Shark PowerDetect Speed Cordless Stick Vacuum", store: "Best Buy", category: "Home", price: 199.99, was: 499.99, url: "https://www.bestbuy.com/site/searchpage.jsp?st=Shark+PowerDetect+Speed", checked: CHECKED_AT, source: "Bee Bulletin deal table (Best Buy release, Nov 17)" },
+  { id: "dyson-v9-motorbar", title: "Dyson V9 Motorbar cordless vacuum", store: "Target", category: "Home", price: 269.99, was: 599.99, url: "https://www.target.com/s?searchTerm=Dyson+V9+Motorbar", checked: CHECKED_AT, source: "FINCHANNEL (Nov 27)" },
+  { id: "ninja-air-fryer-xl", title: "Ninja Air Fryer XL", store: "Amazon", category: "Kitchen", price: 89.99, was: 179.99, url: "https://www.amazon.com/s?k=Ninja+Air+Fryer+XL", checked: CHECKED_AT, source: "Popular Science, Amazon Black Friday deals (Nov 24)" },
+  { id: "keurig-k-elite", title: "Keurig K-Elite coffee maker", store: "Amazon", category: "Kitchen", price: 119.99, was: 209.99, url: "https://www.amazon.com/s?k=Keurig+K-Elite", checked: CHECKED_AT, source: "Popular Science, Amazon Black Friday deals (Nov 24)" },
+  { id: "instant-pot-pro-6qt", title: "Instant Pot Pro 6-quart pressure cooker", store: "Amazon", category: "Kitchen", price: 99.99, was: 169.99, url: "https://www.amazon.com/s?k=Instant+Pot+Pro+6+quart", checked: CHECKED_AT, source: "Popular Science, Amazon Black Friday deals (Nov 24)" },
+  { id: "kindle-paperwhite", title: "Amazon Kindle Paperwhite", store: "Amazon", category: "Tech", price: 129.99, was: 199.99, url: "https://www.amazon.com/s?k=Kindle+Paperwhite", checked: CHECKED_AT, source: "FINCHANNEL (TechRadar, Nov 27)" },
+  { id: "fire-tv-stick-4k", title: "Amazon Fire TV Stick 4K", store: "Amazon", category: "Smart home", price: 19.99, was: 59.99, url: "https://www.amazon.com/s?k=Fire+TV+Stick+4K", checked: CHECKED_AT, source: "The Shortcut, Black Friday deals 2026" },
+  { id: "ring-starter-set", title: "Ring Starter Set: Battery Doorbell 2K + Indoor Cam Plus 2K", store: "Home Depot", category: "Smart home", price: 59.99, was: 139.99, url: "https://www.homedepot.com/s/Ring%20Starter%20Set", checked: CHECKED_AT, source: "TheTechHacker (store prices checked Nov 9)" },
+  { id: "lego-majestic-rhino", title: "LEGO Creator 3-in-1 Majestic Rhino with Birds (31171)", store: "Amazon", category: "Toys", price: 29.99, was: 59.99, url: "https://www.amazon.com/s?k=LEGO+31171+Majestic+Rhino", checked: CHECKED_AT, source: "Consumer Queen LEGO Black Friday deals" },
+  { id: "lego-jango-fett-starship", title: "LEGO Star Wars Jango Fett's Starship (75433)", store: "Walmart", category: "Toys", price: 35, was: 69.99, url: "https://www.walmart.com/search?q=LEGO+75433+Jango+Fett+Starship", checked: CHECKED_AT, source: "Consumer Queen LEGO Black Friday deals" },
+  { id: "crocs-confetti", title: "Crocs Classic Confetti clogs (adult)", store: "eBay", category: "Fashion", price: 22, was: 54.99, url: "https://www.ebay.com/sch/i.html?_nkw=Crocs+Classic+Confetti+clogs", checked: CHECKED_AT, source: "FINCHANNEL (Nov 27)" },
+  { id: "mk-kavon-overcoat", title: "Michael Kors men's wool-cashmere Kavon overcoat", store: "Macy's", category: "Fashion", price: 159.99, was: 595, url: "https://www.macys.com/shop/search?keyword=Michael+Kors+Kavon+overcoat", checked: CHECKED_AT, source: "FINCHANNEL (Nov 27)" },
+];
